@@ -18,3 +18,232 @@ The reconstruction is performed using machine learning models trained on field d
 ---
 
 # Repository Structure
+
+7en1_cropx
+│
+├── data
+│ ├── raw
+│ └── processed
+│
+├── src
+│ ├── analysis
+│ │ └── correlations.py
+│ │
+│ ├── features
+│ │ └── selectors.py
+│ │
+│ ├── models
+│ │ └── train.py
+│ │
+│ └── visualization
+│ └── plots.py
+│
+├── scripts
+│ ├── 01_make_merged_dataset.py
+│ ├── 02_exploratory_analysis.py
+│ ├── 03_correlation_analysis.py
+│ ├── 04_model_training.py
+│ └── 05_generate_figures.py
+│
+├── outputs
+│ ├── figures
+│ └── tables
+│
+└── README.md
+
+
+---
+
+# Dataset Description
+
+The dataset combines measurements from two sensing systems:
+
+### 7-in-1 Soil Sensor
+Measured variables include:
+
+- Soil moisture
+- Soil temperature
+- Soil electrical conductivity
+- Soil pH
+- Nitrogen
+- Phosphorus
+- Potassium
+
+Measurements are available at three depths:
+
+- 20 cm
+- 40 cm
+- 60 cm
+
+### CropX Sensor
+
+Target variables reconstructed in this study:
+
+- Volumetric Water Content (VWC)
+- Pore Water Electrical Conductivity (ECpw)
+
+Depths:
+
+- 20 cm
+- 41 cm
+- 66 cm
+
+---
+
+# Machine Learning Models
+
+The following regression models were evaluated:
+
+- Multiple Linear Regression
+- Random Forest
+- XGBoost
+- Multilayer Perceptron (MLP)
+
+Random Forest achieved the best performance across all targets.
+
+---
+
+# Performance Metrics
+
+Model performance was evaluated using:
+
+- Coefficient of determination (R²)
+- Root Mean Square Error (RMSE)
+- Mean Absolute Error (MAE)
+
+Out-of-bag validation and multi-seed stability analysis were also performed.
+
+---
+
+# Reproducibility
+
+All scripts required to reproduce the analysis are included in this repository.
+
+Typical workflow:
+
+1. Merge raw datasets
+2. Perform exploratory analysis
+3. Compute correlation matrices
+4. Train machine learning models
+5. Generate figures and tables used in the manuscript
+
+---
+
+# Requirements
+
+Python version used:
+
+
+---
+
+# Dataset Description
+
+The dataset combines measurements from two sensing systems:
+
+### 7-in-1 Soil Sensor
+Measured variables include:
+
+- Soil moisture
+- Soil temperature
+- Soil electrical conductivity
+- Soil pH
+- Nitrogen
+- Phosphorus
+- Potassium
+
+Measurements are available at three depths:
+
+- 20 cm
+- 40 cm
+- 60 cm
+
+### CropX Sensor
+
+Target variables reconstructed in this study:
+
+- Volumetric Water Content (VWC)
+- Pore Water Electrical Conductivity (ECpw)
+
+Depths:
+
+- 20 cm
+- 41 cm
+- 66 cm
+
+---
+
+# Machine Learning Models
+
+The following regression models were evaluated:
+
+- Multiple Linear Regression
+- Random Forest
+- XGBoost
+- Multilayer Perceptron (MLP)
+
+Random Forest achieved the best performance across all targets.
+
+---
+
+# Performance Metrics
+
+Model performance was evaluated using:
+
+- Coefficient of determination (R²)
+- Root Mean Square Error (RMSE)
+- Mean Absolute Error (MAE)
+
+Out-of-bag validation and multi-seed stability analysis were also performed.
+
+---
+
+# Reproducibility
+
+All scripts required to reproduce the analysis are included in this repository.
+
+Typical workflow:
+
+1. Merge raw datasets
+2. Perform exploratory analysis
+3. Compute correlation matrices
+4. Train machine learning models
+5. Generate figures and tables used in the manuscript
+
+---
+
+# Requirements
+
+Python version used: 
+Python 3.10+
+
+Main libraries: 
+
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+joblib
+
+Install dependencies with:
+
+pip install -r requirements.txt
+
+
+---
+
+# Citation
+
+If you use this repository in your research, please cite the associated paper:
+
+Parra Barragán, A.F.; Múnera Ramírez, D.A.; Gaviria Gómez, N.
+Reconstructing High-End Soil Sensor Measurements from a Low-Cost 7-in-1 Device in Hass Avocado Orchards Using Random Forest.
+
+---
+
+# License
+
+This project is released for academic and research purposes.
+
+
+
