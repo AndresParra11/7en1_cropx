@@ -18,39 +18,27 @@ The reconstruction is performed using machine learning models trained on field d
 ---
 
 # Repository Structure
-
+```
 7en1_cropx
 │
 ├── data
-│ ├── raw
-│ └── processed
+│   ├── raw           # Raw sensor data (CropX and 7-in-1)
+│   └── processed     # Cleaned and merged datasets
 │
-├── src
-│ ├── analysis
-│ │ └── correlations.py
-│ │
-│ ├── features
-│ │ └── selectors.py
-│ │
-│ ├── models
-│ │ └── train.py
-│ │
-│ └── visualization
-│ └── plots.py
+├── src               # Core source code
+│   ├── analysis      # Statistical and correlation analysis
+│   ├── features      # Feature selection methods
+│   ├── models        # ML model training
+│   └── visualization # Plotting utilities
 │
-├── scripts
-│ ├── 01_make_merged_dataset.py
-│ ├── 02_exploratory_analysis.py
-│ ├── 03_correlation_analysis.py
-│ ├── 04_model_training.py
-│ └── 05_generate_figures.py
+├── scripts           # Reproducible pipeline scripts
 │
 ├── outputs
-│ ├── figures
-│ └── tables
+│   ├── figures       # Generated figures for paper
+│   └── tables        # Result tables
 │
 └── README.md
-
+```
 
 ---
 
