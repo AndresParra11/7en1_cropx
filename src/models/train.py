@@ -253,3 +253,4 @@ def compute_cv_r2_scores(
 ) -> np.ndarray:
     cv = KFold(n_splits=cv_folds, shuffle=True, random_state=RANDOM_STATE)
     return cross_val_score(model, x_train, y_train_target, cv=cv, scoring="r2")
+
