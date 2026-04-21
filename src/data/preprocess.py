@@ -51,12 +51,15 @@ def clean_7in1_dataset(
         "top_moisture_20cm",
         "top_temperature_20cm",
         "top_conductivity_20cm",
+        "top_ph_20cm",
         "medium_moisture_40cm",
         "medium_temperature_40cm",
         "medium_conductivity_40cm",
+        "medium_ph_40cm",
         "bottom_moisture_60cm",
         "bottom_temperature_60cm",
         "bottom_conductivity_60cm",
+        "bottom_ph_60cm",
     ]
 
     # ------------------------------------------------

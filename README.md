@@ -131,88 +131,6 @@ Typical workflow:
 
 # Requirements
 
-Python version used:
-
-
----
-
-# Dataset Description
-
-The dataset combines measurements from two sensing systems:
-
-### 7-in-1 Soil Sensor
-Measured variables include:
-
-- Soil moisture
-- Soil temperature
-- Soil electrical conductivity
-- Soil pH
-- Nitrogen
-- Phosphorus
-- Potassium
-
-Measurements are available at three depths:
-
-- 20 cm
-- 40 cm
-- 60 cm
-
-### CropX Sensor
-
-Target variables reconstructed in this study:
-
-- Volumetric Water Content (VWC)
-- Pore Water Electrical Conductivity (ECpw)
-
-Depths:
-
-- 20 cm
-- 41 cm
-- 66 cm
-
----
-
-# Machine Learning Models
-
-The following regression models were evaluated:
-
-- Multiple Linear Regression
-- Random Forest
-- XGBoost
-- Multilayer Perceptron (MLP)
-
-Random Forest achieved the best performance across all targets.
-
----
-
-# Performance Metrics
-
-Model performance was evaluated using:
-
-- Coefficient of determination (R²)
-- Root Mean Square Error (RMSE)
-- Mean Absolute Error (MAE)
-
-Out-of-bag validation and multi-seed stability analysis were also performed.
-
----
-
-# Reproducibility
-
-All scripts required to reproduce the analysis are included in this repository.
-
-Typical workflow:
-
-1. Merge raw datasets
-2. Perform exploratory analysis
-3. Compute correlation matrices
-4. Train machine learning models
-5. Generate figures and tables used in the manuscript
-
----
-
-# Requirements
-
 Python version used: 
 Python 3.10+
 
@@ -228,7 +146,6 @@ joblib
 Install dependencies with:
 
 pip install -r requirements.txt
-
 
 ---
 
